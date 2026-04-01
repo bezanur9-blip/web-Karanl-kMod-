@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi-Lang Shopping List</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="ust-panel">
+        <select id="dil-secici">
+            <option value="tr">Türkçe 🇹🇷</option>
+            <option value="en">English 🇺🇸</option>
+            <option value="de">Deutsch 🇩🇪</option>
+            <option value="ar">العربية 🇸🇦</option>
+        </select>
+        <button id="tema-btn" class="tema-kontrol">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+    </div>
+
+    <div class="container">
+        <h2 id="baslik"><i class="fa-solid fa-basket-shopping"></i> Alışveriş Listesi</h2>
+        
+        <div class="input-group">
+            <input type="text" id="urun-input" placeholder="Ne alacaksın?">
+            <button id="ekle-btn">Ekle</button>
+        </div>
+
+        <ul id="liste"></ul>
+        
+        <button id="temizle-btn" class="btn-clear">Listeyi Temizle</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

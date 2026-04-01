@@ -1,0 +1,81 @@
+:root {
+    --bg-color: #f0f2f5;
+    --card-bg: white;
+    --text-color: #1c1e21;
+    --item-bg: #f8f9fa;
+}
+
+body.dark-mode {
+    --bg-color: #18191a;
+    --card-bg: #242526;
+    --text-color: #e4e6eb;
+    --item-bg: #3a3b3c;
+}
+
+/* Arapça İçin Sağdan Sola Düzeni */
+body.rtl {
+    direction: rtl;
+    text-align: right;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding-top: 80px;
+    transition: 0.3s;
+    margin: 0;
+}
+
+.ust-panel {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    display: flex;
+    gap: 10px;
+    z-index: 100;
+}
+
+/* RTL durumunda paneli sola alalım */
+body.rtl .ust-panel {
+    right: auto;
+    left: 20px;
+}
+
+select, .tema-kontrol {
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    cursor: pointer;
+    background: var(--card-bg);
+    color: var(--text-color);
+}
+
+.container {
+    background: var(--card-bg);
+    width: 90%;
+    max-width: 400px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 12px 28px rgba(0,0,0,0.1);
+}
+
+.input-group { display: flex; gap: 10px; margin-bottom: 20px; }
+
+input {
+    flex: 1; padding: 12px; border: 1px solid #ddd; border-radius: 8px;
+    background: var(--item-bg); color: var(--text-color);
+}
+
+button#ekle-btn { background: #2ecc71; color: white; border: none; border-radius: 8px; cursor: pointer; min-width: 70px; }
+
+ul { list-style: none; padding: 0; }
+
+li {
+    background: var(--item-bg); margin-bottom: 8px; padding: 12px;
+    display: flex; justify-content: space-between; border-radius: 8px; align-items: center;
+}
+
+.btn-clear { width: 100%; background: #e74c3c; color: white; border: none; padding: 10px; border-radius: 8px; margin-top: 15px; cursor: pointer; font-weight: bold; }
